@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KUVB – Sicherheit im Sportunterricht</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f4f6f9;
+      color: #222;
+      padding: 2rem 1rem;
+    }
+    header {
+      background: #003f7f;
+      color: white;
+      padding: 1.5rem 2rem;
+      border-radius: 8px;
+      margin-bottom: 2rem;
+    }
+    header h1 { font-size: 1.6rem; margin-bottom: 0.3rem; }
+    header p { font-size: 0.9rem; opacity: 0.85; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .card-header {
+      padding: 0.9rem 1.2rem;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: white;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .card-header .icon { font-size: 1.2rem; }
+    .card-body { padding: 1rem 1.2rem; }
+    .card-body .source {
+      font-size: 0.75rem;
+      color: #777;
+      margin-bottom: 0.8rem;
+      font-style: italic;
+    }
+    .section-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #555;
+      margin: 0.9rem 0 0.3rem 0;
+    }
+    ul {
+      padding-left: 1.1rem;
+      margin-bottom: 0.4rem;
+    }
+    ul li {
+      font-size: 0.88rem;
+      line-height: 1.55;
+      margin-bottom: 0.25rem;
+    }
+    .tag {
+      display: inline-block;
+      background: #e8f0fe;
+      color: #1a56a8;
+      border-radius: 4px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.15rem 0.5rem;
+      margin-right: 0.3rem;
+      margin-bottom: 0.3rem;
+    }
+    .tag.warn { background: #fff3cd; color: #856404; }
+    .tag.ok   { background: #d4edda; color: #155724; }
+
+    /* Card colour themes */
+    .c1 .card-header { background: #1565c0; }
+    .c2 .card-header { background: #1b5e20; }
+    .c3 .card-header { background: #4a148c; }
+    .c4 .card-header { background: #e65100; }
+    .c5 .card-header { background: #880e4f; }
+    .c6 .card-header { background: #006064; }
+    .c7 .card-header { background: #37474f; }
+    .c8 .card-header { background: #1a237e; }
+
+    .ozon-table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; font-size: 0.83rem; }
+    .ozon-table th { background: #f0f0f0; padding: 0.35rem 0.6rem; text-align: left; font-weight: 700; border: 1px solid #ddd; }
+    .ozon-table td { padding: 0.35rem 0.6rem; border: 1px solid #ddd; vertical-align: top; }
+    .ozon-table tr.ok   td { background: #d4edda; }
+    .ozon-table tr.warn td { background: #fff3cd; }
+    .ozon-table tr.stop td { background: #fde8e0; }
+
+    .highlight {
+      background: #fff8e1;
+      border-left: 3px solid #f59e0b;
+      padding: 0.5rem 0.8rem;
+      border-radius: 0 4px 4px 0;
+      font-size: 0.85rem;
+      margin-top: 0.6rem;
+    }
+    footer {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 0.78rem;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🏃 KUVB – Sicherheit im Sportunterricht</h1>
+  <p>Zusammenfassung der wichtigsten Inhalte aus 8 Dokumenten &nbsp;|&nbsp; Stand: Juni 2026 &nbsp;|&nbsp; Fachschaft Sport</p>
+</header>
+
+<div class="grid">
+
+  <!-- 1. Sicherheit im Sportunterricht -->
+  <div class="card c1">
+    <div class="card-header">
+      <span class="icon">🏟️</span> Sicherheit im Sportunterricht
+    </div>
+    <div class="card-body">
+      <div class="source">KWMBl. I 2003 S. 202 (Bekanntmachung vom 8. April 2003)</div>
+
+      <div class="section-label">Sportstätten &amp; Geräte</div>
+      <ul>
+        <li>Sicht- und Funktionsprüfung <strong>vor jeder Unterrichtsstunde</strong></li>
+        <li>Jährliche Wartung und Instandhaltung durch eine <strong>Fachfirma</strong></li>
+        <li><strong>Groß-Trampoline</strong> sind im Regelunterricht nicht zulässig</li>
+        <li>Ballspieltore müssen <strong>standsicher</strong> verankert sein</li>
+      </ul>
+
+      <div class="section-label">Kleidung &amp; Ausrüstung</div>
+      <ul>
+        <li>Sportgerechte Kleidung und Schuhe sind Pflicht</li>
+        <li><strong>Schmuck, Piercings und Uhren</strong> müssen abgelegt werden</li>
+        <li>Lange Haare sind zusammenzubinden</li>
+        <li>Erforderliche <strong>Sportbrillen</strong> sind zu tragen (ggf. Bruchsicherheit)</li>
+      </ul>
+
+      <div class="section-label">Organisation &amp; Aufsicht</div>
+      <ul>
+        <li>Aufgaben müssen <strong>alters- und entwicklungsgemäß</strong> sein</li>
+        <li>Lehrkraft hält sich <strong>am gefährlichsten Ort</strong> auf</li>
+        <li>Helfen und Sichern bleibt <strong>Verantwortung der Lehrkraft</strong> – kann nicht vollständig delegiert werden</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 2. Sicherheit in der Schule (SUV) -->
+  <div class="card c2">
+    <div class="card-header">
+      <span class="icon">🛡️</span> Gesetzliche Unfallversicherung (SUV)
+    </div>
+    <div class="card-body">
+      <div class="source">KWMBl. I 2003 S. 81 (Bekanntmachung vom 2. April 2003)</div>
+
+      <div class="section-label">Versicherungsschutz</div>
+      <ul>
+        <li>Schüler/innen sind versichert bei: <strong>Schulveranstaltungen, Schulweg, Betreuungsmaßnahmen</strong></li>
+        <li>Träger: KUVB / Bayer. LUK / Unfallkasse München</li>
+      </ul>
+
+      <div class="section-label">Aufgaben der Schulleitung</div>
+      <ul>
+        <li>Informiert Lehrkräfte über Sicherheitsbestimmungen und SUV</li>
+        <li>Bestellt einen <strong>Sicherheitsbeauftragten</strong></li>
+        <li><strong>Unfallanzeige</strong> bei jeder Verletzung mit ärztlicher Behandlung</li>
+        <li>Sofortige Meldung bei tödlichen oder schweren Unfällen</li>
+      </ul>
+
+      <div class="section-label">Aufgaben der Lehrkräfte</div>
+      <ul>
+        <li><strong>Unfallprävention und Sicherheitserziehung</strong> als Bildungsauftrag</li>
+        <li>Schüler zum Erkennen von Gefahren befähigen</li>
+        <li>Regelmäßige <strong>Erste-Hilfe-Fortbildung</strong> (Kosten trägt KUVB)</li>
+        <li>Unfallanzeige mit Formblatt bei ärztlicher Behandlung ausfüllen</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 3. Pädagogische Gefährdungsbeurteilung -->
+  <div class="card c3">
+    <div class="card-header">
+      <span class="icon">📋</span> Pädagogische Gefährdungsbeurteilung
+    </div>
+    <div class="card-body">
+      <div class="source">KUVB / Bayer. LUK, Mai 2020</div>
+
+      <div class="section-label">3-Schritt-Prozess</div>
+      <ul>
+        <li><strong>1. Gefährdungen erkennen</strong> – technisch, organisatorisch, personell</li>
+        <li><strong>2. Risiken bewerten</strong> – Risikomatrix nach Nohl (Eintrittswahrscheinlichkeit × Schadensausmaß)</li>
+        <li><strong>3. Schutzmaßnahmen ergreifen</strong> und dokumentieren</li>
+      </ul>
+
+      <div class="section-label">Verantwortung</div>
+      <ul>
+        <li>Schulleitung hat <strong>Garantenstellung</strong> und Gesamtverantwortung</li>
+        <li>Gefährdungsbeurteilung ist <strong>Planungspflicht</strong> vor neuen/risikobehafteten Unterrichtsinhalten</li>
+      </ul>
+
+      <div class="section-label">Praxisbeispiele</div>
+      <ul>
+        <li><strong>Helm- und Schutzpflicht</strong> bei Roll- und Gleitsportgeräten (Skateboard, Inliner etc.)</li>
+        <li>Parkour: Risikoabwägung, Stufenaufbau, geeignetes Gelände</li>
+        <li>Mountainbike-Ausfahrten: Streckenbegehung vorab</li>
+      </ul>
+
+      <div class="highlight">
+        📥 Online-Formular zur Dokumentation: <strong>www.schulsport-kuvb.de</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Inklusion im Schulsport -->
+  <div class="card c4">
+    <div class="card-header">
+      <span class="icon">♿</span> Inklusion im Schulsport
+    </div>
+    <div class="card-body">
+      <div class="source">DGUV Information 202-113, November 2021 (148 Seiten)</div>
+
+      <div class="section-label">Förderschwerpunkte</div>
+      <div>
+        <span class="tag">Lernen</span>
+        <span class="tag">Emot./soz. Entwicklung</span>
+        <span class="tag">Sprache</span>
+        <span class="tag">Geistige Entwicklung</span>
+        <span class="tag">Körper/Motorik</span>
+        <span class="tag">Hören</span>
+        <span class="tag">Sehen</span>
+        <span class="tag">Autismus (ASS)</span>
+      </div>
+
+      <div class="section-label">Chronische Erkrankungen im Sport</div>
+      <div>
+        <span class="tag warn">Epilepsie</span>
+        <span class="tag warn">Asthma</span>
+        <span class="tag warn">Diabetes</span>
+        <span class="tag warn">Adipositas</span>
+      </div>
+
+      <div class="section-label">Pädagogische Leitprinzipien</div>
+      <ul>
+        <li><strong>Individualisierung und Differenzierung</strong> als Grundprinzip</li>
+        <li>Angepasste Organisations- und Ordnungsrahmen für heterogene Gruppen</li>
+        <li>Differenzierungsmaßnahmen: Material, Aufgaben, Raum, Sozialform</li>
+      </ul>
+
+      <div class="section-label">Medikamentengabe</div>
+      <ul>
+        <li>Landesspezifische Vorschriften beachten (→ KMS Medikamentengabe)</li>
+        <li>Weiterführend: DGUV Information 202-091</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 5. Medikamentengabe -->
+  <div class="card c5">
+    <div class="card-header">
+      <span class="icon">💊</span> Medikamentengabe durch Lehrkräfte
+    </div>
+    <div class="card-body">
+      <div class="source">StMBW, II.5-BP4004.8/2/22, 19. August 2016</div>
+
+      <div class="section-label">Akute Erkrankungen</div>
+      <ul>
+        <li>Lehrkräfte dürfen <strong>keine Diagnosen stellen</strong> und <strong>keine Medikamente eigenmächtig ausgeben</strong></li>
+        <li>→ Personensorgeberechtigte kontaktieren; kranke Schüler bleiben zu Hause</li>
+        <li>Bei <strong>akutem Notfall</strong>: Erste Hilfe leisten + Notarzt rufen</li>
+      </ul>
+
+      <div class="section-label">Chronische Erkrankungen – zulässige Hilfsmaßnahmen</div>
+      <ul>
+        <li><span class="tag ok">Erlaubt</span> Tabletten, Saft, Tropfen, Spray, Zäpfchen verabreichen</li>
+        <li><span class="tag ok">Erlaubt</span> Blutzucker messen, Insulinpen einstellen, Insulinpumpe bedienen, subkutane Injektion</li>
+        <li><span class="tag warn">Verboten</span> Sonden legen, Katheter, i.v./i.m.-Spritzen setzen (nur med. Fachpersonal)</li>
+      </ul>
+
+      <div class="section-label">Voraussetzungen für die Medikamentengabe</div>
+      <ul>
+        <li><strong>Freiwillige</strong> Übernahme – keine Dienstpflicht; schriftliche Bereitschaftserklärung</li>
+        <li><strong>Schriftliche Vereinbarung</strong> Schule ↔ Eltern (Anlage A) + <strong>ärztliche Verordnung</strong></li>
+        <li><strong>Unterweisung</strong> der Lehrkraft durch Arzt/Fachstelle; <strong>Dokumentation</strong> jeder Gabe (Anlage C)</li>
+        <li><strong>Vertretungsregelung</strong> muss vorhanden sein (2. Lehrkraft freiwillig bereit)</li>
+        <li>Medikamente: nur Originalverpackung, verschlossen lagern, Verfallsdatum prüfen</li>
+      </ul>
+
+      <div class="section-label">Notfall</div>
+      <ul>
+        <li>Im Notfall sind <strong>alle zur Hilfeleistung verpflichtet</strong> – auch med. Maßnahmen (z. B. Adrenalin-Injektion bei Anaphylaxie) sind zulässig</li>
+        <li>Ärztlichen Notfallplan für betroffene Schüler anlegen lassen</li>
+      </ul>
+
+      <div class="highlight">
+        ⚖️ Haftung: Persönliche Haftung der Lehrkraft nur bei <strong>Vorsatz oder grober Fahrlässigkeit</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. Trendsportarten -->
+  <div class="card c6">
+    <div class="card-header">
+      <span class="icon">🧗</span> Trendsportarten &amp; Aufsichtspflicht
+    </div>
+    <div class="card-body">
+      <div class="source">StMUK, II.1–5 S 4430-6.19796, 15. April 2013</div>
+
+      <div class="section-label">Kommerzielle Anbieter bei Schulveranstaltungen</div>
+      <ul>
+        <li>Nur <strong>zeitlich befristete Schnupperangebote</strong> zulässig (keine reguläre Lehrplanvermittlung durch Externe)</li>
+        <li>Begleitende Lehrkraft muss <strong>eigene Erfahrungen, Sicherheits- und Rettungstechniken</strong> der Sportart kennen</li>
+        <li>Bei <strong>mehrtägigen Schülerfahrten</strong> zusätzlich: Sportstudium, staatl. Weiterbildungslehrgang, Trainer-C-Lizenz o. Ä.</li>
+      </ul>
+
+      <div class="section-label">Extremsportarten</div>
+      <ul>
+        <li><span class="tag warn">Dringend abraten</span> Rafting, Canyoning, Schlauchreiten, Downhill-MTB, Segelfliegen</li>
+        <li><strong>Hochseilgärten</strong>: intensive Vorbereitung; Lehrkraft sollte Parcours vorab durchlaufen</li>
+      </ul>
+
+      <div class="section-label">Aufsichtspflicht</div>
+      <ul>
+        <li>Aufsichtspflicht verbleibt <strong>immer bei der Schule/Lehrkraft</strong> – Delegation an Externe ist <strong>nicht möglich</strong></li>
+        <li>Entscheidung über Veranstaltung: <strong>Schulleitung</strong> nach pädagogischem Ermessen</li>
+        <li>Bei Aufsichtspflichtverletzung: gesetzl. UV kann Regress nehmen; <strong>strafrechtliche Konsequenzen</strong> möglich</li>
+        <li>Schulische Veranstaltung = gesetzlicher Unfallschutz für Schüler/innen</li>
+      </ul>
+
+      <div class="section-label">Lehrkräfte bei Dienstveranstaltungen</div>
+      <ul>
+        <li>Dienstherr hat <strong>Fürsorgepflicht</strong> – gesundheitsgefährliche Angebote müssen verhindert werden</li>
+        <li>Keine Lehrkraft darf zu riskanten Aktivitäten gedrängt werden</li>
+      </ul>
+    </div>
+  </div>
+
+
+  <!-- 7. Sportunterricht bei erhöhter Ozonkonzentration -->
+  <div class="card c7">
+    <div class="card-header">
+      <span class="icon">🌫️</span> Sportunterricht bei erhöhter Ozonkonzentration
+    </div>
+    <div class="card-body">
+      <div class="source">Bekanntmachung vom 1. August 1991, geändert 30. September 1991 (KWMBl.)</div>
+
+      <div class="section-label">Grenzwerte &amp; Maßnahmen</div>
+      <table class="ozon-table">
+        <tr>
+          <th>Ozonwert</th>
+          <th>Maßnahmen</th>
+        </tr>
+        <tr class="ok">
+          <td>bis 180 µg/m³</td>
+          <td>Keine Einschränkungen – Sportunterricht uneingeschränkt möglich</td>
+        </tr>
+        <tr class="warn">
+          <td>180–360 µg/m³</td>
+          <td>Mehrstündige Ausdauerbelastungen im Freien vermeiden; Inhalte modifizieren; <strong>Asthmatiker</strong> von Langzeitbelastungen freistellen</td>
+        </tr>
+        <tr class="stop">
+          <td>ab 360 µg/m³<br><em>(Ozonwarnstufe)</em></td>
+          <td><strong>Kein Schulsport im Freien</strong> – Unterricht in die Halle verlagern</td>
+        </tr>
+      </table>
+
+      <div class="section-label">Konkrete Empfehlungen (180–360 µg/m³)</div>
+      <ul>
+        <li><strong>Leichtathletik:</strong> Kurzstrecken, Sprung, Wurf – unbedenklich; Mittel- und Langstrecken einschränken</li>
+        <li><strong>Mannschaftsspiele:</strong> keine Bedenken (intermittierende Belastung)</li>
+        <li><strong>Schulsportfeste:</strong> Ausdauerbelastungen nicht in Spitzenwertzeiten (ca. 11–19 Uhr) legen</li>
+      </ul>
+
+      <div class="section-label">Hallensport</div>
+      <ul>
+        <li>In der Halle ist Sportunterricht <strong>immer uneingeschränkt möglich</strong> (Ozonkonzentration in Innenräumen deutlich geringer)</li>
+      </ul>
+
+      <div class="highlight">
+        ⚠️ Risikozeiten: Schönwetterperioden, intensive Sonneneinstrahlung ca. 11–19 Uhr
+      </div>
+    </div>
+  </div>
+
+  <!-- 8. Schwimmunterricht -->
+  <div class="card c8">
+    <div class="card-header">
+      <span class="icon">🏊</span> Schwimmunterricht an Schulen
+    </div>
+    <div class="card-body">
+      <div class="source">Bekanntmachung vom 1. April 1996, KWMBl. I 1996 S. 192</div>
+
+      <div class="section-label">Organisation</div>
+      <ul>
+        <li>Schwimmer und Nichtschwimmer in <strong>getrennte Gruppen</strong> einteilen</li>
+        <li><strong>Nichtschwimmergruppen: max. 15 Teilnehmer</strong></li>
+        <li>Regelmäßige Schülerzählungen: zu Beginn, Ende und <strong>mehrfach während</strong> des Unterrichts</li>
+        <li>Lehrkraft betritt Schwimmhalle als <strong>Erste</strong>, verlässt als <strong>Letzte</strong> (nach Beckenkontrolle)</li>
+      </ul>
+
+      <div class="section-label">Aufsicht &amp; Standort</div>
+      <ul>
+        <li>Lehrkraft leitet Unterricht vom <strong>Beckenrand außerhalb des Wassers</strong></li>
+        <li>Alle Schüler müssen im Blickfeld sein; <strong>Fenster im Rücken</strong> (kein Gegenlicht/Spiegelung)</li>
+        <li>Bei Demonstrationen im Wasser: Schüler müssen sich <strong>außerhalb</strong> des Beckens befinden</li>
+        <li>Strecken-/Tieftauchen: <strong>Einzelbeaufsichtigung</strong> erforderlich</li>
+        <li><strong>Kein Schwimmunterricht</strong> in freien Gewässern (Seen, Flüsse)</li>
+      </ul>
+
+      <div class="section-label">Sicherheitsregeln</div>
+      <ul>
+        <li>Kopfsprünge erst ab <strong>1,50 m Wassertiefe</strong> zulässig</li>
+        <li>Absprungfläche erst betreten, wenn Sprungbereich frei ist</li>
+        <li>Lehrkraft und Hilfskräfte unterrichten in <strong>Schwimmkleidung</strong></li>
+      </ul>
+
+      <div class="section-label">Qualifikation Lehrkraft</div>
+      <ul>
+        <li>Nachweis der <strong>Rettungsfähigkeit</strong> erforderlich</li>
+        <li>Beherrschung von <strong>Erster Hilfe und Wiederbelebung</strong></li>
+        <li>Geeignet: Sportlehrer/in, Fachlehrer Sport, F-Übungsleiter-Lizenz Schwimmen, staatl. gepr. Schwimmlehrer (bis Jgst. 10)</li>
+        <li>Hilfskräfte: mindestens <strong>Rettungsschwimmabzeichen Bronze</strong></li>
+      </ul>
+
+      <div class="highlight">
+        ⚠️ Verantwortung bleibt <strong>immer bei der Lehrkraft</strong> – auch bei Einsatz von Hilfskräften
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  Fachschaft Sport &nbsp;|&nbsp; Quellen: KUVB, StMBW, StMUK, DGUV &nbsp;|&nbsp; Erstellt Juni 2026
+</footer>
+
+</body>
+</html>
